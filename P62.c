@@ -7,3 +7,10 @@ char empname[20];
 int age;
 float emp_sal;
 };
+void main()
+{
+struct employee empl;
+emp1.emp_no= 65421;
+strcpy(emp1.empname, "Hari");
+emp1.age=29;
+emp1.emp_sal=25000.00;
