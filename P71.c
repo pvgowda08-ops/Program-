@@ -16,3 +16,10 @@ printf("Enter Employee Name:");
 scanf("%s",emp1.empname);
 printf("Enter Employee age:");
 scanf("%d",&emp1.age);
+printf("Enter Employee salary:");
+scanf("%f", &emp1.emp sal);
+printf("Employee Number=%d\n",emp1.emp_no);
+printf("Employee Name=%s\n",emp1.empname);
+printf("Employee Age=%d\n", emp1.age);
+printf("Employee Salary=%f\n", emp1.emp sal);
+}
